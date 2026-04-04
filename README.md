@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Cheska Trinidad</h1>
-<h3 align="center">A passionate Full-Stack Developer from the Philippines 🇵🇭</h3>
+<h1 align="center">Hi 👋, I'm Cheska </h1>
+<h3 align="center">BS Computer Science | IT Professional at DOLE | Passionate about AI Innovation, Data Analysis & Full-Stack Development (Laravel, Flutter, YOLOv5)</h3>
 
 <p align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGd6cGw2dDgzZ29rMXhtZWE1eHBsMHg2eHFncmVxcm9vOW52aXI4aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dJD0xpWqYDkic/giphy.gif" width="300" alt="Dee Dee Typing GIF">
